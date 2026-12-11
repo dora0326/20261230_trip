@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>嘉義跨年行程表</title>
+<style>
+  :root { --ink:#1f2933; --sub:#616e7c; --line:#e4e7eb; --accent:#2f6fde; --soft:#eef4fe; --warm:#fff6e5; --warm-ink:#8a5a00; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:#f5f7fa; color:var(--ink); font-family:"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif; font-size:16px; line-height:1.55; }
+  .wrap { max-width:440px; margin:0 auto; padding:20px 14px 32px; }
+  header { padding:8px 4px 16px; }
+  h1 { font-size:24px; margin:0 0 4px; }
+  .meta { color:var(--sub); font-size:14px; }
+  nav { display:flex; gap:8px; overflow-x:auto; padding:0 4px 14px; }
+  nav a { flex:none; text-decoration:none; color:var(--accent); background:#fff; border:1px solid var(--line); border-radius:999px; padding:6px 12px; font-size:14px; }
+  section { background:#fff; border-radius:14px; padding:16px; margin-bottom:14px; box-shadow:0 1px 2px rgba(0,0,0,.05); }
+  h2 { font-size:19px; margin:0 0 2px; }
+  .theme { color:var(--sub); font-size:14px; margin-bottom:12px; }
+  .item { display:grid; grid-template-columns:92px 1fr; gap:10px; padding:10px 0; border-top:1px solid var(--line); }
+  .item:first-of-type { border-top:none; }
+  .time { color:var(--accent); font-weight:600; font-size:14px; padding-top:1px; }
+  .what { font-weight:600; }
+  .note { color:var(--sub); font-size:14px; }
+  .tag { display:inline-block; font-size:12px; border-radius:6px; padding:1px 6px; margin-left:4px; background:var(--soft); color:var(--accent); vertical-align:1px; font-weight:500; }
+  a.map { color:var(--accent); font-size:14px; }
+  .plan { border:1px solid var(--line); border-radius:12px; padding:12px; margin-top:10px; }
+  .plan.best { border-color:var(--accent); background:var(--soft); }
+  .plan h3 { margin:0 0 8px; font-size:16px; }
+  .row { display:flex; justify-content:space-between; gap:10px; padding:5px 0; font-size:15px; }
+  .row span:last-child { text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; }
+  .row.total { border-top:1px dashed #b8c4d6; margin-top:4px; padding-top:8px; font-weight:700; }
+  .alert { background:var(--warm); color:var(--warm-ink); border-radius:10px; padding:10px 12px; font-size:14px; margin-top:12px; }
+  ol { margin:0; padding-left:22px; }
+  ol li { padding:4px 0; }
+  .grp { font-weight:700; font-size:14px; color:var(--accent); margin:12px 0 2px; }
+  #pack label { display:flex; align-items:baseline; gap:8px; padding:5px 0; font-size:15px; flex-wrap:wrap; }
+  #pack label input { width:18px; height:18px; flex:none; position:relative; top:3px; margin:0; }
+  #pack label .note { flex-basis:100%; padding-left:26px; margin-top:-2px; }
+  .src { color:var(--sub); font-size:12px; margin-top:10px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>嘉義跨年行程表</h1>
+    <div class="meta">12/30（三）～ 1/1（五）｜3 人</div>
+  </header>
+
+  <nav>
+    <a href="#d1">12/30</a><a href="#d2">12/31</a><a href="#d3">1/1</a><a href="#go">怎麼去</a><a href="#food">雞肉飯</a><a href="#pack">帶什麼</a><a href="#todo">待辦</a>
+  </nav>
+
+  <section id="d1">
+    <h2>12/30（三）</h2>
+    <div class="theme">南下＋市區夜市</div>
+    <div class="item"><div class="time">10:11</div><div><div class="what">高鐵 817 次 台北 → 雲林</div><div class="note">兩人。全票 930＋大學生 695（學生 75 折），共 1,625。學生記得帶學生證正本</div></div></div>
+    <div class="item"><div class="time">11:39</div><div><div class="what">抵達高鐵雲林站，搭計程車到會合點</div><div class="note">約 20 分鐘；雲林站計程車少，下車前先叫車</div></div></div>
+    <div class="item"><div class="time">約 12:10</div><div><div class="what">先把行李放到住處、吃午餐</div><div class="note">朋友會來接，帶我們進去（要刷卡）</div></div></div>
+    <div class="item"><div class="time">14:00–16:00</div><div><div class="what">朋友有事，兩人先自己玩</div></div></div>
+    <div class="item"><div class="time">17:00</div><div><div class="what">跟朋友會合</div><div class="note">集合點：早上的會合點</div></div></div>
+    <div class="item"><div class="time">晚上</div><div><div class="what">逛嘉義市區夜市</div><div class="note">晚餐順便吃雞肉飯</div></div></div>
+    <div class="item"><div class="time">夜</div><div><div class="what">回住處休息</div></div></div>
+  </section>
+
+  <section id="d2">
+    <h2>12/31（四）</h2>
+    <div class="theme">KHTOY＋劍湖山＋跨年</div>
+    <div class="item"><div class="time">09:50</div><div><div class="what">iRent 取車</div><div class="note">超過 15 分鐘沒取車會被取消</div></div></div>
+    <div class="item"><div class="time">10:00–11:00</div><div><div class="what">KHTOY 絨毛玩偶旗艦館</div><div class="note">有免費停車場。營業 09:30–17:00，週三公休（所以排這天）。開幕時免費入館，現況待確認（05-2216559）</div><a class="map" href="https://maps.google.com/?q=621%E5%98%89%E7%BE%A9%E7%B8%A3%E6%B0%91%E9%9B%84%E9%84%89%E5%B7%A5%E6%A5%AD%E4%B8%80%E8%B7%AF6-6%E8%99%9FKHTOY%E7%B5%A8%E6%AF%9B%E7%8E%A9%E5%81%B6%E6%97%97%E8%89%A6%E9%A4%A8&amp;ftid=0x346e97d4e6bb2ca9:0x8bdf2075e6eed12a">KHTOY 地圖</a></div></div>
+    <div class="item"><div class="time">11:00</div><div><div class="what">出發去劍湖山</div></div></div>
+    <div class="item"><div class="time">途中</div><div><div class="what">朋友推薦的拍照景點<span class="tag">可選</span></div><div class="note">往劍湖山路上會經過，門票不貴、很好拍</div><a class="map" href="https://maps.app.goo.gl/LCAMoVznqYcq78FF7">景點地圖</a></div></div>
+    <div class="item"><div class="time">白天</div><div><div class="what">劍湖山</div></div></div>
+    <div class="item"><div class="time">20:00 起</div><div><div class="what">跨年晚會＋煙火</div><div class="note">散場時間不確定，預留塞車時間</div></div></div>
+    <div class="item"><div class="time">凌晨</div><div><div class="what">開車回住處</div></div></div>
+  </section>
+
+  <section id="d3">
+    <h2>1/1（五）</h2>
+    <div class="theme">休息＋回台北</div>
+    <div class="item"><div class="time">睡飽</div><div><div class="what">自由活動</div><div class="note">去吃沒吃到的雞肉飯</div></div></div>
+    <div class="item"><div class="time">下午～晚上</div><div><div class="what">一起回台北</div></div></div>
+  </section>
+
+  <section id="go">
+    <h2>12/30 怎麼去</h2>
+    <div class="theme">目的地：會合點</div>
+
+    <div class="plan best">
+      <h3>高鐵雲林站＋計程車</h3>
+      <div class="row"><span>817 次 10:11 台北 → 11:39 雲林</span><span></span></div>
+      <div class="row"><span>全票</span><span>930</span></div>
+      <div class="row"><span>大學生（75 折）</span><span>695</span></div>
+      <div class="row total"><span>高鐵兩人合計</span><span>1,625</span></div>
+      <div class="row"><span>計程車 雲林站→會合點（約 20 分）</span><span>跳表計費</span></div>
+      <div class="note" style="margin-top:6px">雲林站計程車少，下車前先用 55688 等叫車 App 叫車</div>
+    </div>
+
+    <div class="alert">學生搭車要帶<b>學生證正本（要有這學期註冊章）</b>，沒有的話加帶在學證明正本；電子版要事先下載，車上不能現場上網查</div>
+    <div class="alert">1/1 回台北的票請早點訂，元旦連假北上票很快賣完</div>
+  </section>
+
+  <section id="food">
+    <h2>雞肉飯口袋名單</h2>
+    <div class="theme">嘉義人推薦</div>
+    <ol>
+      <li><b>阿霞</b><span class="tag">推薦人本命</span></li>
+      <li><b>阿樓師</b></li>
+      <li><b>阿宏</b></li>
+    </ol>
+  </section>
+
+  <section id="pack">
+    <h2>攜帶清單</h2>
+    <div class="theme">點一下可以打勾</div>
+    <div class="grp">證件／錢</div>
+    <label><input type="checkbox">身分證、健保卡</label>
+    <label><input type="checkbox">駕照<span class="note">（要輪流開 iRent 的人，也要先註冊會員）</span></label>
+    <label><input type="checkbox">悠遊卡／一卡通</label>
+    <label><input type="checkbox">現金<span class="note">（夜市、雞肉飯多半只收現金）</span></label>
+    <label><input type="checkbox">高鐵票（App）：去程＋1/1 回程</label>
+    <div class="grp">衣物</div>
+    <label><input type="checkbox">換洗衣物 2 套＋貼身衣物、睡衣</label>
+    <label><input type="checkbox">薄外套<span class="note">（看煙火到凌晨會涼）</span></label>
+    <label><input type="checkbox">好走的鞋<span class="note">（劍湖山走很多路）</span></label>
+    <label><input type="checkbox">拖鞋<span class="note">（住處洗澡用）</span></label>
+    <div class="grp">盥洗</div>
+    <label><input type="checkbox">牙刷、牙膏、毛巾</label>
+    <label><input type="checkbox">洗面乳、保養品、隱眼用品</label>
+    <div class="grp">電子</div>
+    <label><input type="checkbox">充電器＋線</label>
+    <label><input type="checkbox">行動電源<span class="note">（拍煙火很耗電）</span></label>
+    <div class="grp">戶外</div>
+    <label><input type="checkbox">防曬、帽子、太陽眼鏡</label>
+    <label><input type="checkbox">折疊傘／輕便雨衣</label>
+    <label><input type="checkbox">水壺</label>
+    <label><input type="checkbox">防水袋＋小毛巾<span class="note">（玩會濕的設施才需要）</span></label>
+    <div class="grp">過夜</div>
+    <label><input type="checkbox">睡袋＋床墊<span class="note">（兩人其中一人帶）</span></label>
+    <div class="grp">其他</div>
+    <label><input type="checkbox">常備藥（暈車、腸胃、止痛）</label>
+    <label><input type="checkbox">衛生紙、濕紙巾</label>
+    <div class="alert">問朋友：要不要自備枕頭、毯子？</div>
+  </section>
+
+  <section id="todo">
+    <h2>待辦／待確認</h2>
+    <ol>
+      <li>iRent 預約：12/31 取車～1/1 凌晨還車（還車約 5 點待確認），附近車少要快訂</li>
+      <li>高鐵去程：817 次已選好，記得完成付款、取票</li>
+      <li>訂 1/1 回程高鐵（雲林→台北，全票 1＋大學生 1）</li>
+      <li>預約雲林站到會合點的計程車</li>
+      <li>確認 KHTOY 現在要不要門票</li>
+      <li>出發前查天氣（12 月還很熱）</li>
+    </ol>
+  </section>
+</div>
+</body>
+</html>
